@@ -124,7 +124,7 @@ meson install -C build
 | `install/lib/taint/kt_runtime.o` | 运行时与内核侧 ABI，**插桩后重链模块时常用** |
 | `install/lib/taint/*.a` / `*.so` | 用户态 transport 等（按目标是否构建而定） |
 
-> 该项目是论文RFuzzer中的一部分，现在只提供编译后的版本，LLVM的Pass源码将在论文发表后开源，尽情期待。
+> 该项目是论文RFuzzer中的一部分，现在只提供编译后的版本，LLVM的Pass源码将在论文发表后开源，敬请期待。
 
 仅调试 Pass 本体而不安装时，也可在 `llvm/build` 下找到对应的 `.so`，但 **`instrument-*` 子命令默认从仓库下的 `install/lib/` 加载**，见下一节。
 

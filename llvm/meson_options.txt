@@ -1,0 +1,7 @@
+# Meson构建选项配置
+
+option('llvm_dir', type: 'string', value: '',
+  description: 'LLVM安装目录路径，如果未设置则使用LLVM_DIR环境变量')
+
+option('linux_dir', type: 'string', value: '',
+  description: 'Linux内核源码根目录路径')

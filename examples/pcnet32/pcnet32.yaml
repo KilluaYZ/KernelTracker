@@ -1,0 +1,94 @@
+dev:
+  vendor_id: 0x1022
+  device_id: 0x2001
+  sub_vendor_id: 0
+  sub_device_id: 0
+  class_id: 0xff
+  name: edu
+  bus_type: PCI
+  mems: []
+  irq:
+    irq_status:
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+    - false
+  romfile: null
+  revision: 0x10
+  description: QEMU Edu Device
+  dma:
+    state:
+      src: 0
+      dst: 0
+      cnt: 0
+      cmd: 0
+    dma_start: 0
+    dma_size: 0
+    dma_mask: 18446744073709551615
+    dma_buffer: []
+bars:
+- bar_type: PIO
+  bar_idx: 0
+  mem:
+    base: 0
+    size: 512
+    data: {}
+- bar_type: MMIO
+  bar_idx: 1
+  mem:
+    base: 0
+    size: 2048
+    data: {}
+- bar_type: MMIO
+  bar_idx: 2
+  mem:
+    base: 0
+    size: 2048
+    data: {}
+- bar_type: MMIO
+  bar_idx: 3
+  mem:
+    base: 0
+    size: 2048
+    data: {}
+- bar_type: MMIO
+  bar_idx: 4
+  mem:
+    base: 0
+    size: 2048
+    data: {}
+- bar_type: MMIO
+  bar_idx: 5
+  mem:
+    base: 0
+    size: 2048
+    data: {}
+msix_bar_idx: -1

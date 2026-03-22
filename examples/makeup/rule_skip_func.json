@@ -1,0 +1,16 @@
+[
+    {
+        "name": "skip Node_20",
+        "enabled": true,
+        "type": "SKIP_FUNC",
+        "function_name": "Node_20",
+        "return_value": 0
+    },
+    {
+        "name": "skip Node_3",
+        "enabled": true,
+        "type": "SKIP_FUNC",
+        "function_name": "Node_3",
+        "return_value": 0
+    }
+]

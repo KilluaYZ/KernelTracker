@@ -1,0 +1,17 @@
+# 内核模块编译产生的文件
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+.*.cmd
+.tmp_versions/
+Module.symvers
+modules.order
+
+# 编译中间文件
+*.i
+*.s
+*.lst

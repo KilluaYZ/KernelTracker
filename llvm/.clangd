@@ -1,0 +1,13 @@
+# CompileFlags:
+#   Add: 
+#     - -I/root/linux_debug_template_6_10/share/v6.10/include
+#     - -I/root/linux_debug_template_6_10/share/v6.10/arch/x86/include
+#     - -I/root/linux_debug_template_6_10/share/v6.10/arch/x86/include/generated
+#     - -I/root/linux_debug_template_6_10/share/v6.10/include/uapi
+#     - -I/root/linux_debug_template_6_10/share/v6.10/arch/x86/include/uapi
+#     - -I/root/linux_debug_template_6_10/share/v6.10/include/generated/uapi
+#     - -D__KERNEL__
+#     - -D__GNUC__
+#     - -D__x86_64__
+#     - -DDEBUG
+#     - -I/root/rfuzzer/analyser/taint_analyser/kerneltracker/llvm/include

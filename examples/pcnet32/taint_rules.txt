@@ -1,0 +1,11 @@
+fun:pcnet32_init_module=untaint 
+fun:pcnet32_cleanup_module=untaint 
+fun:pcnet32_remove_one=untaint 
+fun:pcnet32_pm_suspend=untaint 
+fun:pcnet32_pm_resume=untaint 
+fun:pcnet32_init_module=untaint
+fun:pcnet32_init_module=main
+fun:pcnet32_probe_pci=untaint
+fun:pcnet32_probe_pci=main
+fun:init_module=untaint
+fun:init_module=main

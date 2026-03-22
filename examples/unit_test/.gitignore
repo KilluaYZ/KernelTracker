@@ -1,0 +1,6 @@
+*.o
+unit_test
+*.bc
+*.ll
+unit_test_taint
+*.log

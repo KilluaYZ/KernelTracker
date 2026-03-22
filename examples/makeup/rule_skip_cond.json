@@ -1,0 +1,9 @@
+[
+    {
+        "name": "skip Node_5.c:17",
+        "enabled": true,
+        "type": "SKIP_COND",
+        "file_name": "Node_5.c",
+        "line": 17
+    }
+]

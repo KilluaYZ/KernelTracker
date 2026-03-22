@@ -1,0 +1,10 @@
+fun:edu_init=main 
+fun:edu_init=untaint 
+fun:init_module=main 
+fun:init_module=untaint 
+fun:edu_exit=untaint 
+fun:edu_probe=untaint 
+fun:edu_remove=untaint 
+fun:edu_read=untaint 
+fun:edu_write=untaint 
+fun:edu_open=untaint

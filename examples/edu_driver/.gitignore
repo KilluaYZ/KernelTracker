@@ -1,0 +1,12 @@
+*.cmd
+*.o
+*.ko
+*.mod.c 
+*.mod
+*.symvers
+*.order 
+*.bc
+*.ll
+*.log
+*.ko.fixed
+*.ko.backup
